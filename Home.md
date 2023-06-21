@@ -31,8 +31,3 @@ sudo systemctl enable jenkins
 sudo systemctl start jenkins
 sudo systemctl status jenkins
 Step - 4 Open port 8080 from AWS Console:
-You are watching my videos, right ?
-
-I think we are pretty much done here.
-
-Thanks
